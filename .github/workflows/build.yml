@@ -2,9 +2,7 @@ name: Build PhotoFind (iOS)
 
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+    tags: ['v*']
   workflow_dispatch:
 
 jobs:
